@@ -1,0 +1,45 @@
+# --- Python ignores ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+*.db
+*.sqlite3
+
+# --- Flutter / Dart ignores ---
+.dart_tool/
+.packages
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+build/
+/frontend/build/
+
+# Android generated files
+frontend/android/local.properties
+frontend/android/key.properties
+frontend/android/app/src/main/res/values/strings.xml
+frontend/android/app/google-services.json
+
+# iOS generated files
+frontend/ios/Flutter/Generated.xcconfig
+frontend/ios/Flutter/flutter_export_environment.sh
+frontend/ios/Flutter/flutter_plugins.cmake
+frontend/ios/Pods/
+frontend/ios/.symlinks/
+
+# Web generated files
+frontend/web/flutter_bootstrap.js
+
+# --- IDEs and Text Editors ignores ---
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+*.log
